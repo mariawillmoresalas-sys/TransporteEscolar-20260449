@@ -28,5 +28,22 @@ namespace TransporteEscolar
 
         public bool Activo { get; set; } = true;
 
+        private Ruta? ruta;
+        public Ruta? Ruta
+        {
+            get
+            {
+                return ruta;
+            }
+            set
+            {
+                if (value == null)
+                {
+                    throw new ArgumentException("Debe seleccionar una ruta.");
+                }
+
+                ruta = value;
+            }
+        }
     }
 }
