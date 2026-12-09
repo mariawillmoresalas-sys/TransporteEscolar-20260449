@@ -61,24 +61,7 @@ namespace TransporteEscolar
             }
         }
 
-        private string cedula = ""; 
-        public string Cedula
-        {
-            get
-            {
-                return cedula;
-            }
-            set
-            {
-                if (string.IsNullOrWhiteSpace(value))
-                {
-                    throw new ArgumentException("La cedula no puede estar vacía.");
-                }
-
-                cedula = value;
-            }
-        }
-
+       
 
     }
 }
