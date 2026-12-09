@@ -8,44 +8,25 @@ namespace TransporteEscolar
 
     public class Estudiante : Persona
     {
-        private string curso = "";
-        public string Curso
-        {
-
-            get
-            {
-                return curso;
-            }
-            set
-            {
-                if (string.IsNullOrWhiteSpace(value))
-                {
-                    throw new ArgumentException("El curso no puede estar vacío.");
-                }
-                curso = value;
-            }
-
-        }
-
-        private int edad = 0;
-        public int Edad
+        private decimal cuotamensual = 0;
+        public decimal CuotaMensual
         {
             get
             {
-                return edad;
+                return cuotamensual;
             }
             set
             {
-                if (value <= 0)
+                if (value < 0)
                 {
-                    throw new ArgumentException("La edad debe ser mayor que cero.");
+                    throw new ArgumentException("La cuota mensual no puede ser negativa.");
                 }
-                edad = value;
+                cuotamensual = value;
             }
-
-
-
-
         }
+
+
+        public bool Activo { get; set; } = true;
+
     }
 }
