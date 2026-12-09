@@ -1,0 +1,431 @@
+﻿namespace TransporteEscolar
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            grpRegistro = new GroupBox();
+            btnLimpiar = new Button();
+            btnGuardar = new Button();
+            ckbCuotaMensual = new CheckBox();
+            numCuotaMensual = new NumericUpDown();
+            cmbSeleccionarRuta = new ComboBox();
+            txtDireccion = new TextBox();
+            txtTelefono = new TextBox();
+            txtNombreCompleto = new TextBox();
+            ckbEstudianteActivo = new CheckBox();
+            lblCuotaMensual = new Label();
+            lblSeleccionarRutas = new Label();
+            lblTelefono = new Label();
+            lblDireccion = new Label();
+            lblNombre = new Label();
+            grpControl = new GroupBox();
+            lstResultado = new ListBox();
+            cmbMes = new ComboBox();
+            btnRegistrarPago = new Button();
+            numAño = new NumericUpDown();
+            cmbEstudiante = new ComboBox();
+            txtMonto = new TextBox();
+            ckbPago = new CheckBox();
+            lblMonto = new Label();
+            lblAño = new Label();
+            lblMes = new Label();
+            lblEstudiante = new Label();
+            btnSalir = new Button();
+            btnPagosMensuales = new Button();
+            btnRutas = new Button();
+            btnEstudiante = new Button();
+            btnInicio = new Button();
+            grpRegistro.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)numCuotaMensual).BeginInit();
+            grpControl.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)numAño).BeginInit();
+            SuspendLayout();
+            // 
+            // grpRegistro
+            // 
+            grpRegistro.Controls.Add(btnLimpiar);
+            grpRegistro.Controls.Add(btnGuardar);
+            grpRegistro.Controls.Add(ckbCuotaMensual);
+            grpRegistro.Controls.Add(numCuotaMensual);
+            grpRegistro.Controls.Add(cmbSeleccionarRuta);
+            grpRegistro.Controls.Add(txtDireccion);
+            grpRegistro.Controls.Add(txtTelefono);
+            grpRegistro.Controls.Add(txtNombreCompleto);
+            grpRegistro.Controls.Add(ckbEstudianteActivo);
+            grpRegistro.Controls.Add(lblCuotaMensual);
+            grpRegistro.Controls.Add(lblSeleccionarRutas);
+            grpRegistro.Controls.Add(lblTelefono);
+            grpRegistro.Controls.Add(lblDireccion);
+            grpRegistro.Controls.Add(lblNombre);
+            grpRegistro.Location = new Point(204, 13);
+            grpRegistro.Name = "grpRegistro";
+            grpRegistro.Size = new Size(605, 253);
+            grpRegistro.TabIndex = 0;
+            grpRegistro.TabStop = false;
+            grpRegistro.Text = "Registro de estudiante y ruta";
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.Location = new Point(447, 185);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(120, 39);
+            btnLimpiar.TabIndex = 14;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = true;
+            // 
+            // btnGuardar
+            // 
+            btnGuardar.Location = new Point(285, 186);
+            btnGuardar.Name = "btnGuardar";
+            btnGuardar.Size = new Size(120, 35);
+            btnGuardar.TabIndex = 13;
+            btnGuardar.Text = "Guardar";
+            btnGuardar.UseVisualStyleBackColor = true;
+            // 
+            // ckbCuotaMensual
+            // 
+            ckbCuotaMensual.AutoSize = true;
+            ckbCuotaMensual.Location = new Point(356, 121);
+            ckbCuotaMensual.Name = "ckbCuotaMensual";
+            ckbCuotaMensual.Size = new Size(108, 20);
+            ckbCuotaMensual.TabIndex = 12;
+            ckbCuotaMensual.Text = "Cuota mensual";
+            ckbCuotaMensual.UseVisualStyleBackColor = true;
+            // 
+            // numCuotaMensual
+            // 
+            numCuotaMensual.Location = new Point(120, 185);
+            numCuotaMensual.Name = "numCuotaMensual";
+            numCuotaMensual.Size = new Size(120, 22);
+            numCuotaMensual.TabIndex = 11;
+            // 
+            // cmbSeleccionarRuta
+            // 
+            cmbSeleccionarRuta.FormattingEnabled = true;
+            cmbSeleccionarRuta.Location = new Point(119, 145);
+            cmbSeleccionarRuta.Name = "cmbSeleccionarRuta";
+            cmbSeleccionarRuta.Size = new Size(121, 24);
+            cmbSeleccionarRuta.TabIndex = 10;
+            // 
+            // txtDireccion
+            // 
+            txtDireccion.Location = new Point(92, 74);
+            txtDireccion.Name = "txtDireccion";
+            txtDireccion.Size = new Size(491, 22);
+            txtDireccion.TabIndex = 8;
+            // 
+            // txtTelefono
+            // 
+            txtTelefono.Location = new Point(92, 105);
+            txtTelefono.Name = "txtTelefono";
+            txtTelefono.Size = new Size(151, 22);
+            txtTelefono.TabIndex = 7;
+            // 
+            // txtNombreCompleto
+            // 
+            txtNombreCompleto.Location = new Point(130, 38);
+            txtNombreCompleto.Name = "txtNombreCompleto";
+            txtNombreCompleto.Size = new Size(453, 22);
+            txtNombreCompleto.TabIndex = 6;
+            // 
+            // ckbEstudianteActivo
+            // 
+            ckbEstudianteActivo.AutoSize = true;
+            ckbEstudianteActivo.Location = new Point(19, 214);
+            ckbEstudianteActivo.Name = "ckbEstudianteActivo";
+            ckbEstudianteActivo.Size = new Size(119, 20);
+            ckbEstudianteActivo.TabIndex = 5;
+            ckbEstudianteActivo.Text = "Estudiante activo";
+            ckbEstudianteActivo.UseVisualStyleBackColor = true;
+            // 
+            // lblCuotaMensual
+            // 
+            lblCuotaMensual.AutoSize = true;
+            lblCuotaMensual.Location = new Point(19, 185);
+            lblCuotaMensual.Name = "lblCuotaMensual";
+            lblCuotaMensual.Size = new Size(89, 16);
+            lblCuotaMensual.TabIndex = 4;
+            lblCuotaMensual.Text = "Cuota mensual";
+            // 
+            // lblSeleccionarRutas
+            // 
+            lblSeleccionarRutas.AutoSize = true;
+            lblSeleccionarRutas.Location = new Point(19, 145);
+            lblSeleccionarRutas.Name = "lblSeleccionarRutas";
+            lblSeleccionarRutas.Size = new Size(96, 16);
+            lblSeleccionarRutas.TabIndex = 3;
+            lblSeleccionarRutas.Text = "Seleccionar ruta:";
+            // 
+            // lblTelefono
+            // 
+            lblTelefono.AutoSize = true;
+            lblTelefono.Location = new Point(19, 113);
+            lblTelefono.Name = "lblTelefono";
+            lblTelefono.Size = new Size(55, 16);
+            lblTelefono.TabIndex = 2;
+            lblTelefono.Text = "Teléfono";
+            // 
+            // lblDireccion
+            // 
+            lblDireccion.AutoSize = true;
+            lblDireccion.Location = new Point(19, 79);
+            lblDireccion.Name = "lblDireccion";
+            lblDireccion.Size = new Size(59, 16);
+            lblDireccion.TabIndex = 1;
+            lblDireccion.Text = "Dirección";
+            // 
+            // lblNombre
+            // 
+            lblNombre.AutoSize = true;
+            lblNombre.Location = new Point(19, 41);
+            lblNombre.Name = "lblNombre";
+            lblNombre.Size = new Size(107, 16);
+            lblNombre.TabIndex = 0;
+            lblNombre.Text = "Nombre completo";
+            // 
+            // grpControl
+            // 
+            grpControl.Controls.Add(lstResultado);
+            grpControl.Controls.Add(cmbMes);
+            grpControl.Controls.Add(btnRegistrarPago);
+            grpControl.Controls.Add(numAño);
+            grpControl.Controls.Add(cmbEstudiante);
+            grpControl.Controls.Add(txtMonto);
+            grpControl.Controls.Add(ckbPago);
+            grpControl.Controls.Add(lblMonto);
+            grpControl.Controls.Add(lblAño);
+            grpControl.Controls.Add(lblMes);
+            grpControl.Controls.Add(lblEstudiante);
+            grpControl.Location = new Point(204, 272);
+            grpControl.Name = "grpControl";
+            grpControl.Size = new Size(605, 253);
+            grpControl.TabIndex = 1;
+            grpControl.TabStop = false;
+            grpControl.Text = "Control de pagos y atrasos";
+            // 
+            // lstResultado
+            // 
+            lstResultado.FormattingEnabled = true;
+            lstResultado.Location = new Point(267, 41);
+            lstResultado.Name = "lstResultado";
+            lstResultado.Size = new Size(322, 196);
+            lstResultado.TabIndex = 16;
+            // 
+            // cmbMes
+            // 
+            cmbMes.BackColor = Color.White;
+            cmbMes.FormattingEnabled = true;
+            cmbMes.Location = new Point(54, 76);
+            cmbMes.Name = "cmbMes";
+            cmbMes.Size = new Size(207, 24);
+            cmbMes.TabIndex = 15;
+            // 
+            // btnRegistrarPago
+            // 
+            btnRegistrarPago.Location = new Point(87, 214);
+            btnRegistrarPago.Name = "btnRegistrarPago";
+            btnRegistrarPago.Size = new Size(121, 33);
+            btnRegistrarPago.TabIndex = 13;
+            btnRegistrarPago.Text = "Registrar pago";
+            btnRegistrarPago.UseVisualStyleBackColor = true;
+            // 
+            // numAño
+            // 
+            numAño.Location = new Point(54, 106);
+            numAño.Name = "numAño";
+            numAño.Size = new Size(81, 22);
+            numAño.TabIndex = 11;
+            // 
+            // cmbEstudiante
+            // 
+            cmbEstudiante.FormattingEnabled = true;
+            cmbEstudiante.Location = new Point(87, 41);
+            cmbEstudiante.Name = "cmbEstudiante";
+            cmbEstudiante.Size = new Size(174, 24);
+            cmbEstudiante.TabIndex = 10;
+            // 
+            // txtMonto
+            // 
+            txtMonto.Location = new Point(110, 142);
+            txtMonto.Name = "txtMonto";
+            txtMonto.Size = new Size(151, 22);
+            txtMonto.TabIndex = 7;
+            // 
+            // ckbPago
+            // 
+            ckbPago.AutoSize = true;
+            ckbPago.Location = new Point(19, 186);
+            ckbPago.Name = "ckbPago";
+            ckbPago.Size = new Size(147, 20);
+            ckbPago.TabIndex = 5;
+            ckbPago.Text = "Pago con atraso/mora";
+            ckbPago.UseVisualStyleBackColor = true;
+            // 
+            // lblMonto
+            // 
+            lblMonto.AutoSize = true;
+            lblMonto.Location = new Point(19, 145);
+            lblMonto.Name = "lblMonto";
+            lblMonto.Size = new Size(86, 16);
+            lblMonto.TabIndex = 3;
+            lblMonto.Text = "Monto a pagar";
+            // 
+            // lblAño
+            // 
+            lblAño.AutoSize = true;
+            lblAño.Location = new Point(19, 113);
+            lblAño.Name = "lblAño";
+            lblAño.Size = new Size(30, 16);
+            lblAño.TabIndex = 2;
+            lblAño.Text = "Año";
+            // 
+            // lblMes
+            // 
+            lblMes.AutoSize = true;
+            lblMes.Location = new Point(19, 79);
+            lblMes.Name = "lblMes";
+            lblMes.Size = new Size(29, 16);
+            lblMes.TabIndex = 1;
+            lblMes.Text = "Mes";
+            // 
+            // lblEstudiante
+            // 
+            lblEstudiante.AutoSize = true;
+            lblEstudiante.Location = new Point(19, 41);
+            lblEstudiante.Name = "lblEstudiante";
+            lblEstudiante.Size = new Size(64, 16);
+            lblEstudiante.TabIndex = 0;
+            lblEstudiante.Text = "Estudiante";
+            // 
+            // btnSalir
+            // 
+            btnSalir.Location = new Point(46, 289);
+            btnSalir.Name = "btnSalir";
+            btnSalir.Size = new Size(120, 35);
+            btnSalir.TabIndex = 14;
+            btnSalir.Text = "Salir";
+            btnSalir.UseVisualStyleBackColor = true;
+            // 
+            // btnPagosMensuales
+            // 
+            btnPagosMensuales.Location = new Point(46, 230);
+            btnPagosMensuales.Name = "btnPagosMensuales";
+            btnPagosMensuales.Size = new Size(120, 35);
+            btnPagosMensuales.TabIndex = 15;
+            btnPagosMensuales.Text = "Pagos mensuales";
+            btnPagosMensuales.UseVisualStyleBackColor = true;
+            // 
+            // btnRutas
+            // 
+            btnRutas.Location = new Point(46, 169);
+            btnRutas.Name = "btnRutas";
+            btnRutas.Size = new Size(120, 35);
+            btnRutas.TabIndex = 16;
+            btnRutas.Text = "Rutas";
+            btnRutas.UseVisualStyleBackColor = true;
+            // 
+            // btnEstudiante
+            // 
+            btnEstudiante.Location = new Point(46, 103);
+            btnEstudiante.Name = "btnEstudiante";
+            btnEstudiante.Size = new Size(120, 35);
+            btnEstudiante.TabIndex = 17;
+            btnEstudiante.Text = "Estudiante";
+            btnEstudiante.UseVisualStyleBackColor = true;
+            // 
+            // btnInicio
+            // 
+            btnInicio.Location = new Point(46, 39);
+            btnInicio.Name = "btnInicio";
+            btnInicio.Size = new Size(120, 35);
+            btnInicio.TabIndex = 18;
+            btnInicio.Text = "Inicio/apartado";
+            btnInicio.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 16F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Azure;
+            ClientSize = new Size(856, 553);
+            Controls.Add(btnInicio);
+            Controls.Add(btnEstudiante);
+            Controls.Add(btnRutas);
+            Controls.Add(btnPagosMensuales);
+            Controls.Add(btnSalir);
+            Controls.Add(grpControl);
+            Controls.Add(grpRegistro);
+            Font = new Font("Book Antiqua", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ForeColor = SystemColors.ActiveCaptionText;
+            Name = "Form1";
+            Text = "Form1";
+            grpRegistro.ResumeLayout(false);
+            grpRegistro.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)numCuotaMensual).EndInit();
+            grpControl.ResumeLayout(false);
+            grpControl.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)numAño).EndInit();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private GroupBox grpRegistro;
+        private Label lblDireccion;
+        private Label lblNombre;
+        private Label lblCuotaMensual;
+        private Label lblSeleccionarRutas;
+        private Label lblTelefono;
+        private TextBox txtDireccion;
+        private TextBox txtTelefono;
+        private TextBox txtNombreCompleto;
+        private CheckBox ckbEstudianteActivo;
+        private CheckBox ckbCuotaMensual;
+        private NumericUpDown numCuotaMensual;
+        private ComboBox cmbSeleccionarRuta;
+        private Button btnLimpiar;
+        private Button btnGuardar;
+        private GroupBox grpControl;
+        private Button btnRegistrarPago;
+        private NumericUpDown numAño;
+        private ComboBox cmbEstudiante;
+        private TextBox txtMonto;
+        private CheckBox ckbPago;
+        private Label lblMonto;
+        private Label lblAño;
+        private Label lblMes;
+        private Label lblEstudiante;
+        private ComboBox cmbMes;
+        private ListBox lstResultado;
+        private Button btnSalir;
+        private Button btnPagosMensuales;
+        private Button btnRutas;
+        private Button btnEstudiante;
+        private Button btnInicio;
+    }
+}
