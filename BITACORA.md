@@ -67,3 +67,22 @@ Al cambiar el estado de los pagos, tuve que cambiar el método ToString para que
 Solución:
 
 Actualicé las condiciones usando la enumeración EstadoPago y una expresión switch para que cada estado se muestre correctamente.
+
+
+Tiempo trabajado:[7:23a.m/8:03a.m]
+
+Continuación del trabajo realizado:
+
+He creado la clase PagoInvalidoException para controlar los errores relacionados con los pagos. Luego la incorporé a la validación del monto en la clase Pago, para que el sistema pueda detectar cuando se introduce una cantidad incorrecta.
+
+También usé try y catch en el botón Registrar Pago del formulario. De esta forma se pueden capturar los errores cuando se introduce un monto inválido o un dato que no corresponde a un número. Así se muestra un mensaje al usuario en lugar de cerrar el programa.
+
+Dificultades:
+
+Al validar los pagos era necesario diferenciar los errores producidos por un monto incorrecto de los errores causados por introducir letras u otros caracteres.
+
+Solución:
+
+Se implementó una excepción personalizada para los montos inválidos y se utilizaron bloques catch específicos para controlar cada tipo de error.
+
+Commit: Agrega el control de errores en los pagos.
