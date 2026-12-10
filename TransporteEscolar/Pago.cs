@@ -85,14 +85,19 @@ namespace TransporteEscolar
 
 
 
+        //Indica el estado actual de la mensualidad, si está pendiente,
+        //pagada o pagada con atraso.
 
-        public bool PagoConAtraso { get; set; } = false;
+        public EstadoPago Estado { get; set; } = EstadoPago.Pendiente;
 
+        //Indica si el pago se realizó con atraso.
         public DateTime FechaRegistro { get; set; } = DateTime.Now;
 
-
+        
         public override string ToString()
         {
+            //Determina el nombre del estudiante,
+            //si no hay estudiante asignado, se muestra "Sin estudiante"
             string nombreEstudiante = "Sin estudiante";
 
             if (Estudiante != null)
@@ -100,12 +105,15 @@ namespace TransporteEscolar
                 nombreEstudiante = Estudiante.Nombre;
             }
 
-            string estado = "Pagado";
+            //Determina el texto dependiendo del estado del pago,
+            //si está pendiente, pagado o pagado con atraso.
+            string estado = Estado switch
+            { EstadoPago.Pendiente => "Pendiente",
+                EstadoPago.Pagado => "Pagado",
+                EstadoPago.PagadoConAtraso => "Pagado con atraso",
+                _ => "Desconocido"
+            };
 
-            if (PagoConAtraso)
-            {
-                estado = "Pagado con atraso";
-            }
 
             return nombreEstudiante + " - " + Mes + " " + Año +
                    " - RD$" + Monto.ToString("N2") + " - " + estado;
