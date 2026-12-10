@@ -54,3 +54,16 @@ Me costó cambiar el estado de los pagos. Al principio usaba una condición para
 Cómo lo resolví:
 
 Usé una enumeración llamada EstadoPago y una expresión switch para reconocer cada estado y enseñar el resultado que le tocaba.
+
+
+Tiempo trabajado:[6:30a.m/7:23a.m]
+
+Luego trabajé en la clase ResumenPago, usando un record para organizar la información de los pagos de forma más clara. Además, creé la clase Extensiones que contiene dos métodos nuevos: uno para calcular la cuota anual de un estudiante y otro para verificar si un pago tiene atraso.
+
+Dificultades:
+
+Al cambiar el estado de los pagos, tuve que cambiar el método ToString para que mostrara bien todas las situaciones de las mensualidades.
+
+Solución:
+
+Actualicé las condiciones usando la enumeración EstadoPago y una expresión switch para que cada estado se muestre correctamente.
