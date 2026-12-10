@@ -7,6 +7,7 @@ namespace TransporteEscolar
     public class Pago
     {
         private Estudiante? estudiante = null;
+        [MostrarEnReporte("Estudiante")]
         public Estudiante? Estudiante
         {
             get
@@ -26,6 +27,7 @@ namespace TransporteEscolar
 
 
         private string mes = "";
+        [MostrarEnReporte("Mes")]
         public string Mes
 
         {
@@ -46,6 +48,7 @@ namespace TransporteEscolar
 
 
         private int año = 0;
+        [MostrarEnReporte("Año")]
         public int Año
         {
             get
@@ -66,6 +69,7 @@ namespace TransporteEscolar
         }
 
         private decimal monto = 0;
+        [MostrarEnReporte("Monto")]
         public decimal Monto
         {
             get
@@ -90,6 +94,7 @@ namespace TransporteEscolar
         //Indica el estado actual de la mensualidad, si está pendiente,
         //pagada o pagada con atraso.
 
+        [MostrarEnReporte("Estado")]
         public EstadoPago Estado { get; set; } = EstadoPago.Pendiente;
 
         //Indica si el pago se realizó con atraso.
