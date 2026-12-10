@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             grpRegistro = new GroupBox();
             btnLimpiar = new Button();
             btnGuardar = new Button();
@@ -60,6 +61,13 @@
             btnRutas = new Button();
             btnEstudiante = new Button();
             btnInicio = new Button();
+            lblTutor = new Label();
+            contextMenuStrip1 = new ContextMenuStrip(components);
+            txtTutor = new TextBox();
+            lblParentesco = new Label();
+            cmbParentesco = new ComboBox();
+            txtCelular = new TextBox();
+            lblCelular = new Label();
             grpRegistro.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numCuotaMensual).BeginInit();
             grpControl.SuspendLayout();
@@ -68,6 +76,12 @@
             // 
             // grpRegistro
             // 
+            grpRegistro.Controls.Add(txtCelular);
+            grpRegistro.Controls.Add(lblCelular);
+            grpRegistro.Controls.Add(cmbParentesco);
+            grpRegistro.Controls.Add(lblParentesco);
+            grpRegistro.Controls.Add(txtTutor);
+            grpRegistro.Controls.Add(lblTutor);
             grpRegistro.Controls.Add(btnLimpiar);
             grpRegistro.Controls.Add(btnGuardar);
             grpRegistro.Controls.Add(ckbCuotaMensual);
@@ -82,9 +96,9 @@
             grpRegistro.Controls.Add(lblTelefono);
             grpRegistro.Controls.Add(lblDireccion);
             grpRegistro.Controls.Add(lblNombre);
-            grpRegistro.Location = new Point(204, 13);
+            grpRegistro.Location = new Point(180, 12);
             grpRegistro.Name = "grpRegistro";
-            grpRegistro.Size = new Size(605, 253);
+            grpRegistro.Size = new Size(1053, 253);
             grpRegistro.TabIndex = 0;
             grpRegistro.TabStop = false;
             grpRegistro.Text = "Registro de estudiante y ruta";
@@ -110,7 +124,7 @@
             // ckbCuotaMensual
             // 
             ckbCuotaMensual.AutoSize = true;
-            ckbCuotaMensual.Location = new Point(356, 121);
+            ckbCuotaMensual.Location = new Point(309, 129);
             ckbCuotaMensual.Name = "ckbCuotaMensual";
             ckbCuotaMensual.Size = new Size(108, 20);
             ckbCuotaMensual.TabIndex = 12;
@@ -119,7 +133,7 @@
             // 
             // numCuotaMensual
             // 
-            numCuotaMensual.Location = new Point(120, 185);
+            numCuotaMensual.Location = new Point(120, 195);
             numCuotaMensual.Name = "numCuotaMensual";
             numCuotaMensual.Size = new Size(120, 22);
             numCuotaMensual.TabIndex = 11;
@@ -127,7 +141,7 @@
             // cmbSeleccionarRuta
             // 
             cmbSeleccionarRuta.FormattingEnabled = true;
-            cmbSeleccionarRuta.Location = new Point(119, 145);
+            cmbSeleccionarRuta.Location = new Point(119, 155);
             cmbSeleccionarRuta.Name = "cmbSeleccionarRuta";
             cmbSeleccionarRuta.Size = new Size(121, 24);
             cmbSeleccionarRuta.TabIndex = 10;
@@ -136,27 +150,27 @@
             // 
             txtDireccion.Location = new Point(92, 74);
             txtDireccion.Name = "txtDireccion";
-            txtDireccion.Size = new Size(491, 22);
+            txtDireccion.Size = new Size(381, 22);
             txtDireccion.TabIndex = 8;
             // 
             // txtTelefono
             // 
-            txtTelefono.Location = new Point(92, 105);
+            txtTelefono.Location = new Point(670, 127);
             txtTelefono.Name = "txtTelefono";
-            txtTelefono.Size = new Size(151, 22);
+            txtTelefono.Size = new Size(168, 22);
             txtTelefono.TabIndex = 7;
             // 
             // txtNombreCompleto
             // 
             txtNombreCompleto.Location = new Point(130, 38);
             txtNombreCompleto.Name = "txtNombreCompleto";
-            txtNombreCompleto.Size = new Size(453, 22);
+            txtNombreCompleto.Size = new Size(343, 22);
             txtNombreCompleto.TabIndex = 6;
             // 
             // ckbEstudianteActivo
             // 
             ckbEstudianteActivo.AutoSize = true;
-            ckbEstudianteActivo.Location = new Point(19, 214);
+            ckbEstudianteActivo.Location = new Point(433, 129);
             ckbEstudianteActivo.Name = "ckbEstudianteActivo";
             ckbEstudianteActivo.Size = new Size(119, 20);
             ckbEstudianteActivo.TabIndex = 5;
@@ -166,7 +180,7 @@
             // lblCuotaMensual
             // 
             lblCuotaMensual.AutoSize = true;
-            lblCuotaMensual.Location = new Point(19, 185);
+            lblCuotaMensual.Location = new Point(19, 195);
             lblCuotaMensual.Name = "lblCuotaMensual";
             lblCuotaMensual.Size = new Size(89, 16);
             lblCuotaMensual.TabIndex = 4;
@@ -175,7 +189,7 @@
             // lblSeleccionarRutas
             // 
             lblSeleccionarRutas.AutoSize = true;
-            lblSeleccionarRutas.Location = new Point(19, 145);
+            lblSeleccionarRutas.Location = new Point(19, 155);
             lblSeleccionarRutas.Name = "lblSeleccionarRutas";
             lblSeleccionarRutas.Size = new Size(96, 16);
             lblSeleccionarRutas.TabIndex = 3;
@@ -184,7 +198,7 @@
             // lblTelefono
             // 
             lblTelefono.AutoSize = true;
-            lblTelefono.Location = new Point(19, 113);
+            lblTelefono.Location = new Point(603, 130);
             lblTelefono.Name = "lblTelefono";
             lblTelefono.Size = new Size(55, 16);
             lblTelefono.TabIndex = 2;
@@ -221,9 +235,9 @@
             grpControl.Controls.Add(lblAño);
             grpControl.Controls.Add(lblMes);
             grpControl.Controls.Add(lblEstudiante);
-            grpControl.Location = new Point(204, 272);
+            grpControl.Location = new Point(180, 271);
             grpControl.Name = "grpControl";
-            grpControl.Size = new Size(605, 253);
+            grpControl.Size = new Size(1053, 253);
             grpControl.TabIndex = 1;
             grpControl.TabStop = false;
             grpControl.Text = "Control de pagos y atrasos";
@@ -231,23 +245,23 @@
             // lstResultado
             // 
             lstResultado.FormattingEnabled = true;
-            lstResultado.Location = new Point(267, 41);
+            lstResultado.Location = new Point(526, 21);
             lstResultado.Name = "lstResultado";
-            lstResultado.Size = new Size(322, 196);
+            lstResultado.Size = new Size(488, 196);
             lstResultado.TabIndex = 16;
             // 
             // cmbMes
             // 
             cmbMes.BackColor = Color.White;
             cmbMes.FormattingEnabled = true;
-            cmbMes.Location = new Point(54, 76);
+            cmbMes.Location = new Point(92, 82);
             cmbMes.Name = "cmbMes";
             cmbMes.Size = new Size(207, 24);
             cmbMes.TabIndex = 15;
             // 
             // btnRegistrarPago
             // 
-            btnRegistrarPago.Location = new Point(87, 214);
+            btnRegistrarPago.Location = new Point(343, 106);
             btnRegistrarPago.Name = "btnRegistrarPago";
             btnRegistrarPago.Size = new Size(121, 33);
             btnRegistrarPago.TabIndex = 13;
@@ -256,7 +270,7 @@
             // 
             // numAño
             // 
-            numAño.Location = new Point(54, 106);
+            numAño.Location = new Point(92, 112);
             numAño.Name = "numAño";
             numAño.Size = new Size(81, 22);
             numAño.TabIndex = 11;
@@ -264,14 +278,14 @@
             // cmbEstudiante
             // 
             cmbEstudiante.FormattingEnabled = true;
-            cmbEstudiante.Location = new Point(87, 41);
+            cmbEstudiante.Location = new Point(125, 47);
             cmbEstudiante.Name = "cmbEstudiante";
             cmbEstudiante.Size = new Size(174, 24);
             cmbEstudiante.TabIndex = 10;
             // 
             // txtMonto
             // 
-            txtMonto.Location = new Point(110, 142);
+            txtMonto.Location = new Point(148, 148);
             txtMonto.Name = "txtMonto";
             txtMonto.Size = new Size(151, 22);
             txtMonto.TabIndex = 7;
@@ -279,7 +293,7 @@
             // ckbPago
             // 
             ckbPago.AutoSize = true;
-            ckbPago.Location = new Point(19, 186);
+            ckbPago.Location = new Point(57, 192);
             ckbPago.Name = "ckbPago";
             ckbPago.Size = new Size(147, 20);
             ckbPago.TabIndex = 5;
@@ -289,7 +303,7 @@
             // lblMonto
             // 
             lblMonto.AutoSize = true;
-            lblMonto.Location = new Point(19, 145);
+            lblMonto.Location = new Point(57, 151);
             lblMonto.Name = "lblMonto";
             lblMonto.Size = new Size(86, 16);
             lblMonto.TabIndex = 3;
@@ -298,7 +312,7 @@
             // lblAño
             // 
             lblAño.AutoSize = true;
-            lblAño.Location = new Point(19, 113);
+            lblAño.Location = new Point(57, 119);
             lblAño.Name = "lblAño";
             lblAño.Size = new Size(30, 16);
             lblAño.TabIndex = 2;
@@ -307,7 +321,7 @@
             // lblMes
             // 
             lblMes.AutoSize = true;
-            lblMes.Location = new Point(19, 79);
+            lblMes.Location = new Point(57, 85);
             lblMes.Name = "lblMes";
             lblMes.Size = new Size(29, 16);
             lblMes.TabIndex = 1;
@@ -316,7 +330,7 @@
             // lblEstudiante
             // 
             lblEstudiante.AutoSize = true;
-            lblEstudiante.Location = new Point(19, 41);
+            lblEstudiante.Location = new Point(57, 47);
             lblEstudiante.Name = "lblEstudiante";
             lblEstudiante.Size = new Size(64, 16);
             lblEstudiante.TabIndex = 0;
@@ -324,7 +338,7 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(46, 289);
+            btnSalir.Location = new Point(22, 288);
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(120, 35);
             btnSalir.TabIndex = 14;
@@ -333,7 +347,7 @@
             // 
             // btnPagosMensuales
             // 
-            btnPagosMensuales.Location = new Point(46, 230);
+            btnPagosMensuales.Location = new Point(22, 229);
             btnPagosMensuales.Name = "btnPagosMensuales";
             btnPagosMensuales.Size = new Size(120, 35);
             btnPagosMensuales.TabIndex = 15;
@@ -342,7 +356,7 @@
             // 
             // btnRutas
             // 
-            btnRutas.Location = new Point(46, 169);
+            btnRutas.Location = new Point(22, 168);
             btnRutas.Name = "btnRutas";
             btnRutas.Size = new Size(120, 35);
             btnRutas.TabIndex = 16;
@@ -351,7 +365,7 @@
             // 
             // btnEstudiante
             // 
-            btnEstudiante.Location = new Point(46, 103);
+            btnEstudiante.Location = new Point(22, 102);
             btnEstudiante.Name = "btnEstudiante";
             btnEstudiante.Size = new Size(120, 35);
             btnEstudiante.TabIndex = 17;
@@ -360,19 +374,73 @@
             // 
             // btnInicio
             // 
-            btnInicio.Location = new Point(46, 39);
+            btnInicio.Location = new Point(22, 38);
             btnInicio.Name = "btnInicio";
             btnInicio.Size = new Size(120, 35);
             btnInicio.TabIndex = 18;
             btnInicio.Text = "Inicio/apartado";
             btnInicio.UseVisualStyleBackColor = true;
             // 
+            // lblTutor
+            // 
+            lblTutor.AutoSize = true;
+            lblTutor.Location = new Point(603, 51);
+            lblTutor.Name = "lblTutor";
+            lblTutor.Size = new Size(37, 16);
+            lblTutor.TabIndex = 17;
+            lblTutor.Text = "Tutor";
+            // 
+            // contextMenuStrip1
+            // 
+            contextMenuStrip1.Name = "contextMenuStrip1";
+            contextMenuStrip1.Size = new Size(61, 4);
+            // 
+            // txtTutor
+            // 
+            txtTutor.Location = new Point(646, 41);
+            txtTutor.Name = "txtTutor";
+            txtTutor.Size = new Size(341, 22);
+            txtTutor.TabIndex = 18;
+            // 
+            // lblParentesco
+            // 
+            lblParentesco.AutoSize = true;
+            lblParentesco.Location = new Point(603, 90);
+            lblParentesco.Name = "lblParentesco";
+            lblParentesco.Size = new Size(65, 16);
+            lblParentesco.TabIndex = 19;
+            lblParentesco.Text = "Parentesco";
+            // 
+            // cmbParentesco
+            // 
+            cmbParentesco.FormattingEnabled = true;
+            cmbParentesco.Location = new Point(674, 82);
+            cmbParentesco.Name = "cmbParentesco";
+            cmbParentesco.Size = new Size(168, 24);
+            cmbParentesco.TabIndex = 20;
+            // 
+            // txtCelular
+            // 
+            txtCelular.Location = new Point(92, 113);
+            txtCelular.Name = "txtCelular";
+            txtCelular.Size = new Size(168, 22);
+            txtCelular.TabIndex = 22;
+            // 
+            // lblCelular
+            // 
+            lblCelular.AutoSize = true;
+            lblCelular.Location = new Point(19, 121);
+            lblCelular.Name = "lblCelular";
+            lblCelular.Size = new Size(55, 16);
+            lblCelular.TabIndex = 21;
+            lblCelular.Text = "Teléfono";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 16F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Azure;
-            ClientSize = new Size(856, 553);
+            ClientSize = new Size(1245, 553);
             Controls.Add(btnInicio);
             Controls.Add(btnEstudiante);
             Controls.Add(btnRutas);
@@ -427,5 +495,12 @@
         private Button btnRutas;
         private Button btnEstudiante;
         private Button btnInicio;
+        private TextBox txtTutor;
+        private Label lblTutor;
+        private ContextMenuStrip contextMenuStrip1;
+        private ComboBox cmbParentesco;
+        private Label lblParentesco;
+        private TextBox txtCelular;
+        private Label lblCelular;
     }
 }

@@ -45,5 +45,25 @@ namespace TransporteEscolar
                 ruta = value;
             }
         }
+
+
+        private Tutor? tutor = null;
+        public Tutor? Tutor
+        {
+            get
+            {
+                return tutor;
+            }
+            set
+            {
+                if (value == null)
+                {
+                    throw new ArgumentException("Debe seleccionar un tutor.");
+                }
+                tutor = value;
+            }
+        }
+
+
     }
 }
