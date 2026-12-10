@@ -62,11 +62,11 @@ namespace TransporteEscolar
                     throw new ArgumentException("El año es inválido.");
                 }
                 año = value;
-            }  
+            }
         }
 
-            private decimal monto = 0;
-         public decimal Monto
+        private decimal monto = 0;
+        public decimal Monto
         {
             get
             {
@@ -81,7 +81,7 @@ namespace TransporteEscolar
 
                 monto = value;
             }
-         }
+        }
 
 
 
@@ -93,7 +93,7 @@ namespace TransporteEscolar
         //Indica si el pago se realizó con atraso.
         public DateTime FechaRegistro { get; set; } = DateTime.Now;
 
-        
+
         public override string ToString()
         {
             //Determina el nombre del estudiante,
@@ -118,6 +118,33 @@ namespace TransporteEscolar
             return nombreEstudiante + " - " + Mes + " " + Año +
                    " - RD$" + Monto.ToString("N2") + " - " + estado;
         }
+
+        //Crea un resumen con la informacion de pago,
+        //que se puede usar para mostrar en un reporte o en la interfaz de usuario.
+        public ResumenPago CrearResumen()
+        {
+            //Obtiene el nombre del estudiante, si no hay estudiante asignado,
+            //se muestra "sin estudiante"
+            string nombre ="sin estudiante";
+
+            if (Estudiante != null)
+            {
+                nombre = Estudiante.Nombre;
+            }
+
+
+            //Devuelve los datos agrupados en un objeto ResumenPago,
+            //que es un record que contiene
+            return new ResumenPago(
+                nombre,
+                Mes,
+                Año,
+                Monto,
+                Estado
+            );
+        }
+
+
 
     }
            
