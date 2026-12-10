@@ -1,6 +1,7 @@
 ﻿using System;
 using System.CodeDom;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
 namespace TransporteEscolar
@@ -105,27 +106,40 @@ namespace TransporteEscolar
         }
 
         // Filtra los estudiantes según una condición proporcionada como parámetro.
+        // Filtra los estudiantes según una condición
         public List<Estudiante> FiltrarEstudiantes(Func<Estudiante, bool> condicion)
         {
-            // Crea una lista para almacenar los estudiantes que cumplen con la condición.
+            // Crea una lista para guardar los resultados
             List<Estudiante> resultado = new List<Estudiante>();
 
-            // Recorre la lista de estudiantes y agrega a la lista resultado aquellos que cumplen con la condición.
+            // Recorre todos los estudiantes registrados
             foreach (Estudiante estudiante in estudiantes)
             {
-                //Si el estudiante cumple con la condición, se agrega a la lista resultado.
+                // Comprueba si cumple la condición
                 if (condicion(estudiante))
                 {
                     resultado.Add(estudiante);
                 }
             }
 
-            return resultado;  
-
-
-
-
+            // Devuelve la lista, aunque esté vacía
+            return resultado;
         }
+
+
+        public string GenerarReportePagos()
+
+        {
+            GeneradorReporte generador = new GeneradorReporte();
+
+            return generador.GenerarReporte(ObtenerTodosLosPagos());
+        }
+
+
+
+
+
+        
     }
 }
 

@@ -30,6 +30,7 @@
         {
             components = new System.ComponentModel.Container();
             grpRegistro = new GroupBox();
+            prgReportes = new ProgressBar();
             txtCelular = new TextBox();
             lblCelular = new Label();
             cmbParentesco = new ComboBox();
@@ -68,6 +69,8 @@
             btnEstudiante = new Button();
             btnInicio = new Button();
             contextMenuStrip1 = new ContextMenuStrip(components);
+            btnExportarReporte = new Button();
+            btnMenuReportes = new Button();
             grpRegistro.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numCuotaMensual).BeginInit();
             grpControl.SuspendLayout();
@@ -76,6 +79,7 @@
             // 
             // grpRegistro
             // 
+            grpRegistro.Controls.Add(prgReportes);
             grpRegistro.Controls.Add(txtCelular);
             grpRegistro.Controls.Add(lblCelular);
             grpRegistro.Controls.Add(cmbParentesco);
@@ -102,6 +106,13 @@
             grpRegistro.TabIndex = 0;
             grpRegistro.TabStop = false;
             grpRegistro.Text = "Registro de estudiante y ruta";
+            // 
+            // prgReportes
+            // 
+            prgReportes.Location = new Point(660, 217);
+            prgReportes.Name = "prgReportes";
+            prgReportes.Size = new Size(178, 17);
+            prgReportes.TabIndex = 23;
             // 
             // txtCelular
             // 
@@ -169,6 +180,7 @@
             btnGuardar.TabIndex = 13;
             btnGuardar.Text = "Guardar";
             btnGuardar.UseVisualStyleBackColor = true;
+            btnGuardar.Click += btnGuardar_Click;
             // 
             // ckbCuotaMensual
             // 
@@ -436,12 +448,34 @@
             contextMenuStrip1.Name = "contextMenuStrip1";
             contextMenuStrip1.Size = new Size(61, 4);
             // 
+            // btnExportarReporte
+            // 
+            btnExportarReporte.Location = new Point(22, 353);
+            btnExportarReporte.Name = "btnExportarReporte";
+            btnExportarReporte.RightToLeft = RightToLeft.Yes;
+            btnExportarReporte.Size = new Size(120, 34);
+            btnExportarReporte.TabIndex = 23;
+            btnExportarReporte.Text = "Exportar reporte";
+            btnExportarReporte.UseVisualStyleBackColor = true;
+            btnExportarReporte.Click += btnExportarReporte_Click;
+            // 
+            // btnMenuReportes
+            // 
+            btnMenuReportes.Location = new Point(22, 415);
+            btnMenuReportes.Name = "btnMenuReportes";
+            btnMenuReportes.Size = new Size(120, 31);
+            btnMenuReportes.TabIndex = 24;
+            btnMenuReportes.Text = "Menú reportes";
+            btnMenuReportes.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 16F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Azure;
             ClientSize = new Size(1245, 553);
+            Controls.Add(btnMenuReportes);
+            Controls.Add(btnExportarReporte);
             Controls.Add(btnInicio);
             Controls.Add(btnEstudiante);
             Controls.Add(btnRutas);
@@ -503,5 +537,8 @@
         private Label lblParentesco;
         private TextBox txtCelular;
         private Label lblCelular;
+        private ProgressBar prgReportes;
+        private Button btnExportarReporte;
+        private Button btnMenuReportes;
     }
 }

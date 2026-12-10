@@ -5,6 +5,7 @@ using System.Diagnostics.Eventing.Reader;
 using System.Globalization;
 using System.Reflection;
 using System.Text;
+using System.Threading.Tasks;
 
 namespace TransporteEscolar
 {
@@ -79,6 +80,36 @@ namespace TransporteEscolar
 
             // Devuelve el reporte completo
             return reporte.ToString();
+        }
+
+        // Exporta el reporte sin bloquear la ventana
+        public async Task ExportarReporteAsync(
+            List<Pago> pagos,
+            string rutaArchivo,
+            IProgress<int> progreso)
+        {
+            // Genera el contenido del reporte
+            string contenido = GenerarReporte(pagos);
+
+            // Divide el reporte en líneas
+            string[] lineas = contenido.Split(
+                new[] { Environment.NewLine },
+                StringSplitOptions.None
+            );
+
+            // Crea el archivo de texto
+            using (StreamWriter escritor = new StreamWriter(rutaArchivo))
+            {
+                // Recorre cada línea del reporte
+                for (int i = 0; i < lineas.Length; i++)
+                {
+                    // Escribe cada línea de forma asíncrona
+                    await escritor.WriteLineAsync(lineas[i]);
+
+                    // Actualiza la barra de progreso
+                    progreso.Report((i + 1) * 100 / lineas.Length);
+                }
+            }
         }
     }
 }
