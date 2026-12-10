@@ -53,8 +53,8 @@ namespace TransporteEscolar
 
         //Registra una ruta en el sistema de transporte escolar.
         public void RegistrarRuta(Ruta ruta)
-        
-        { 
+
+        {
             rutas.Add(ruta);
         }
 
@@ -103,13 +103,33 @@ namespace TransporteEscolar
         {
             return new List<Ruta>(rutas);
         }
+
+        // Filtra los estudiantes según una condición proporcionada como parámetro.
+        public List<Estudiante> FiltrarEstudiantes(Func<Estudiante, bool> condicion)
+        {
+            // Crea una lista para almacenar los estudiantes que cumplen con la condición.
+            List<Estudiante> resultado = new List<Estudiante>();
+
+            // Recorre la lista de estudiantes y agrega a la lista resultado aquellos que cumplen con la condición.
+            foreach (Estudiante estudiante in estudiantes)
+            {
+                //Si el estudiante cumple con la condición, se agrega a la lista resultado.
+                if (condicion(estudiante))
+                {
+                    resultado.Add(estudiante);
+                }
+            }
+
+            return resultado;  
+
+
+
+
+        }
     }
-
-
-
-
 }
-           
 
-        
+
+
+
 
