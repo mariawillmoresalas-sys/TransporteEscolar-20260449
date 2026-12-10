@@ -108,3 +108,24 @@ Solución:
 Ordené las operaciones dentro de GestorTransporte y conecté los eventos con los métodos de Form1 para que se ejecuten las acciones correctas.
 
 Commit: Agrega administración de registros y eventos de pago.
+
+
+Tiempo trabajado: [9:30a.m/12:30]
+
+Trabajo realizado:
+
+Me encargué del registro de pagos usando eventos. Para eso creé PagoRegistradoEventArgs, que sirve para compartir la información de cada pago registrado. Además, añadí dos métodos que reciben las notificaciones: uno se ocupa de mostrar un mensaje de confirmación y el otro se encarga de presentar el pago en la lista de resultados.
+
+Luego sumé una función para buscar y filtrar estudiantes, haciendo uso de delegados y expresiones lambda.
+
+Más tarde empecé con la parte de los reportes. Creé MostrarEnReporteAttribute, que permite marcar cuáles datos van a aparecer en los reportes, y dejé armada la clase GeneradorReporte para ordenar la información de los pagos.
+
+Dificultades:
+
+Cuando quise ordenar los eventos y los reportes, tuve que revisar cómo se relacionaban las clases entre sí. Era necesario que la información se pudiera usar sin problemas en ambos lados.
+
+Solución:
+
+Dejé organizados los métodos que registran y muestran los pagos. También armé un sistema de reportes que ayuda a identificar y ordenar los datos que hacen falta.
+
+Commit: Avances en eventos, filtros y generación de reportes.
