@@ -39,3 +39,18 @@ Solución:
 decidí extender el formulario, para hacer espacio para darle uso a la clase Tutor. 
 
 Commit: Agrega los datos del Tutor al formulario.
+
+
+Tiempo trabajado:[5:00a.m/6:30]
+
+Trabajé en la interfaz IValidable para realizar las validaciones de los estudiantes y en IComparable para permitir ordenarlos por nombre. También creé un repositorio genérico para organizar los registros y utilicé IEnumerable para poder recorrerlos.
+
+Además, creé la enumeración EstadoPago para identificar si una mensualidad está pendiente, pagada o fue pagada con atraso. Modifiqué el método ToString para mostrar esa información en el resultado de los pagos.
+
+Problemas que encontré:
+
+Me costó cambiar el estado de los pagos. Al principio usaba una condición para saber si un pago estaba atrasado. Cuando añadí los distintos estados de pago, tuve que ajustar el código para distinguir si estaba pendiente, pagado o pagado con atraso.
+
+Cómo lo resolví:
+
+Usé una enumeración llamada EstadoPago y una expresión switch para reconocer cada estado y enseñar el resultado que le tocaba.
