@@ -86,3 +86,25 @@ Solución:
 Se implementó una excepción personalizada para los montos inválidos y se utilizaron bloques catch específicos para controlar cada tipo de error.
 
 Commit: Agrega el control de errores en los pagos.
+
+
+
+Tiempo trabajado:[8:03a.m/9:01]
+
+Continuación del trabajo realizado:
+
+Seguí trabajando en la clase GestorTransporte para organizar a los estudiantes y sus pagos. Usé listas y diccionarios para guardar y manejar los registros.
+
+También creé un evento que avisa cuando se registra un pago, y dos métodos que reciben la notificación. Uno muestra un mensaje de confirmación y el segundo método añade el pago a la lista de resultados.
+
+Además, diseñé un método que filtra a los estudiantes usando delegados y expresiones lambda.
+
+Dificultades:
+
+Tuve que organizar bien los métodos y vincularlos con las clases adecuadas para evitar errores al registrar y consultar la información.
+
+Solución:
+
+Ordené las operaciones dentro de GestorTransporte y conecté los eventos con los métodos de Form1 para que se ejecuten las acciones correctas.
+
+Commit: Agrega administración de registros y eventos de pago.
