@@ -74,9 +74,11 @@ namespace TransporteEscolar
             }
             set
             {
+                //Comprueba que el monto sea mayor que cero, si no lo es,
+                //lanza una excepción personalizada
                 if (value <= 0)
                 {
-                    throw new ArgumentException("El monto debe ser mayor que cero.");
+                    throw new PagoInvalidoException("El monto debe ser mayor que cero.");
                 }
 
                 monto = value;
