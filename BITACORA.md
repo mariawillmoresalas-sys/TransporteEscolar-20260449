@@ -150,3 +150,24 @@ Solución:
 Se comprobó el funcionamiento de la exportación. Además, se empezó a integrar el registro de estudiantes y responsables con la clase encargada de administrar la información.
 
 Commit: Avances en la conexión del formulario y generación de reportes.
+
+
+
+
+Fecha: 11/12/2026
+
+Trabajo realizado:[4:00a.m/6:07a.m]
+
+Seguí juntando las funciones del sistema Transporte Escolar. Logré registrar estudiantes y sus responsables desde el formulario, y también pude registrar pagos de cada estudiante.
+
+Hice una prueba de exportación y vi que el reporte se crea bien en un archivo de texto, mostrando el estudiante, el mes, el año, el monto y el estado del pago.
+
+Dificultades:
+
+Al probar, el reporte no tenía datos porque aún no había pagos registrados. También tuve que arreglar la validación al registrar estudiantes.
+
+Solución:
+
+Arreglé el método que se usa para registrar estudiantes y conecté el registro de pagos con el gestor del sistema. Por último, vi que los pagos están en la lista y se exportan bien.
+
+Commit: Prueba del registro de pagos y exportación de reportes.
