@@ -129,3 +129,45 @@ Solución:
 Dejé organizados los métodos que registran y muestran los pagos. También armé un sistema de reportes que ayuda a identificar y ordenar los datos que hacen falta.
 
 Commit: Avances en eventos, filtros y generación de reportes.
+
+
+Tiempo trabajado: [5:00p.m/7:33p.m]
+
+ Continuación del trabajo realizado
+
+Continué trabajando en la organización de los reportes del sistema Transporte Escolar. Conecté el generador de reportes con la clase GestorTransporte para obtener los pagos registrados y preparar la información.
+
+También implementé la exportación de los reportes con operaciones asíncronas, usando una barra de progreso para mostrar el avance. Hice una prueba y vi que el archivo se genera correctamente y que la barra de progreso funciona. Durante la prueba, el reporte mostró que todavía no había pagos registrados.
+
+Después revisé los nombres de los controles del formulario para usar los que realmente tengo en el diseño. Empecé a conectar el botón Guardar con las clases Estudiante, Responsable y Ruta, para que los datos se registren desde el formulario.
+
+Dificultades:
+
+Al probar la exportación, el archivo se generaba correctamente, pero no mostraba información de pagos porque todavía no se habían registrado datos en el sistema. También tuve que ajustar algunas referencias a los controles para que coincidieran con los nombres del formulario.
+
+Solución:
+
+Se comprobó el funcionamiento de la exportación. Además, se empezó a integrar el registro de estudiantes y responsables con la clase encargada de administrar la información.
+
+Commit: Avances en la conexión del formulario y generación de reportes.
+
+
+
+
+Fecha: 11/12/2026
+
+Trabajo realizado:[4:00a.m/6:07a.m]
+
+Seguí juntando las funciones del sistema Transporte Escolar. Logré registrar estudiantes y sus responsables desde el formulario, y también pude registrar pagos de cada estudiante.
+
+Hice una prueba de exportación y vi que el reporte se crea bien en un archivo de texto, mostrando el estudiante, el mes, el año, el monto y el estado del pago.
+
+Dificultades:
+
+Al probar, el reporte no tenía datos porque aún no había pagos registrados. También tuve que arreglar la validación al registrar estudiantes.
+
+Solución:
+
+Arreglé el método que se usa para registrar estudiantes y conecté el registro de pagos con el gestor del sistema. Por último, vi que los pagos están en la lista y se exportan bien.
+
+Commit: Prueba del registro de pagos y exportación de reportes.
