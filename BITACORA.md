@@ -156,7 +156,8 @@ Commit: Avances en la conexión del formulario y generación de reportes.
 
 Fecha: 11/12/2026
 
-Trabajo realizado:[4:00a.m/6:07a.m]
+Tiempo trabajado: [7:33p.m/9:00a.m]
+
 
 Seguí juntando las funciones del sistema Transporte Escolar. Logré registrar estudiantes y sus responsables desde el formulario, y también pude registrar pagos de cada estudiante.
 
@@ -171,3 +172,55 @@ Solución:
 Arreglé el método que se usa para registrar estudiantes y conecté el registro de pagos con el gestor del sistema. Por último, vi que los pagos están en la lista y se exportan bien.
 
 Commit: Prueba del registro de pagos y exportación de reportes.
+
+
+
+
+
+## 2026-12-12 · Continuación y finalización del proyecto Transporte Escolar
+
+
+Tiempo trabajado: [9:00a.m/2:40a.m]
+
+
+Hice:
+
+Durante esta sesión continué trabajando en el proyecto Transporte Escolar con Windows Forms y C#. Me enfoqué en mejorar los formularios, en terminar la navegación entre los apartados y en conectar el programa con SQL Server.
+
+Primero hice ajustes en la interfaz. Organicé los botones del menú para consultar Estudiantes, Rutas, Pagos mensuales y Reportes. También cambié la posición del DataGridView, puesto que estaba dentro de un GroupBox y al ocultar el formulario la tabla desaparecía. Solucioné esto colocando el DataGridView directamente en el formulario principal.
+
+Después mejoré la sección de Pagos. Añadí la opción de limpiar los campos del segundo GroupBox, tanto el Estudiante seleccionado, el Mes, el Año, el Monto y el ListBox, sin borrar los registros guardados.
+
+También configuré listas desplegables para elegir Parentescos de tutores y Rutas disponibles, sin necesidad de escribirlos a mano.
+
+En la parte de SQL Server instalé el paquete Microsoft.Data.SqlClient para .NET 10.0 y creé la conexión a la base de datos Transporte Escolar. Esta base contiene las tablas Ruta, Tutor, Estudiante y Pago.
+
+Luego creé la clase OperacionesBD para manejar las operaciones entre el programa y la base de datos. Conecté el registro de Estudiantes para guardar sus datos, junto con el Tutor y la Ruta. También añadí consultas para traer Estudiantes registrados y mostrarlos en el ComboBox de Pagos, permitiendo seleccionar Estudiantes anteriores sin reingresar datos.
+
+Después conecté el registro de Pagos con SQL Server y trabajé en las consultas para mostrar Estudiantes, Rutas y Pagos almacenados. También modifiqué el apartado de reportes para obtener el resumen de Pagos desde la base de datos y preparar la exportación a archivos TXT.
+
+Finalmente ajusté la barra de progreso del reporte. La moví del GroupBox al formulario principal, justo debajo del botón Exportar reporte, para que la posición sea correcta en Visual Studio.
+
+Dificultades encontradas:
+
+Durante el desarrollo surgieron errores que afectaron el programa. Uno fue la ubicación de los controles; al ocultar los GroupBox la tabla desaparecía.
+
+También tuve problemas al conectar las consultas de SQL Server. Una consulta de Rutas usaba por error la información de Pagos. Además, corregí el nombre de la columna del año, que en SQL Server se llamaba Anio y en la consulta se había escrito Año.
+
+Otra dificultad fue la carga de Estudiantes anteriores. Un registro tenía cuota mensual cero, lo que generó un mensaje de validación al iniciar el programa.
+
+Cómo lo resolví:
+
+Revisé los métodos, las consultas y las propiedades de los controles hasta encontrar los errores. Corregí las consultas para que cada botón mostrara la información correcta, ajusté la posición de los controles y actualicé la cuota del Estudiante con valor incorrecto.
+
+También verifiqué la conexión con SQL Server y realicé pruebas de registro y consulta para confirmar que la información se manejara desde el programa.
+
+Encuentro de aprendisaje:
+
+Con este trabajo comprendí mejor la relación entre los formularios de Windows Forms y la base de datos SQL Server. Aprendí a usar cadenas de conexión, consultas SQL desde C#, parámetros, transacciones y métodos para guardar y recuperar datos.
+
+También reforcé mis conocimientos sobre eventos, controles de Windows Forms, validaciones, manejo de errores y organización del código en clases distintas.
+
+Lo más importante que aprendí es que no basta con que un botón funcione; también hay que comprobar que haga la acción correcta y que la información esté organizada.
+
+Commit sugerido:Integración con SQL Server, consultas, pagos y ajustes finales de la interfaz.
