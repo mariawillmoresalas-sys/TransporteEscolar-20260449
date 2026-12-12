@@ -58,7 +58,8 @@ namespace TransporteEscolar
                         // Da formato al monto del pago
                         else if (valor is decimal monto)
                         {
-                            texto = monto.ToString("C2", cultura);
+                            // Muestra el monto en pesos dominicanos
+                            texto = "RD$" + monto.ToString("N2", cultura);
                         }
                         // Comprueba si no hay información
                         else if (valor == null)

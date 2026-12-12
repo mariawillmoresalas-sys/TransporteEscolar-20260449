@@ -30,7 +30,6 @@
         {
             components = new System.ComponentModel.Container();
             grpRegistro = new GroupBox();
-            prgReportes = new ProgressBar();
             txtCelular = new TextBox();
             lblCelular = new Label();
             cmbParentesco = new ComboBox();
@@ -51,16 +50,18 @@
             lblTelefono = new Label();
             lblDireccion = new Label();
             lblNombre = new Label();
+            prgReportes = new ProgressBar();
             grpControl = new GroupBox();
+            btnBarrer = new Button();
             lstResultado = new ListBox();
             cmbMes = new ComboBox();
             btnRegistrarPago = new Button();
-            numAño = new NumericUpDown();
             cmbEstudiante = new ComboBox();
             txtMonto = new TextBox();
             ckbPago = new CheckBox();
             lblMonto = new Label();
             lblAño = new Label();
+            numAño = new NumericUpDown();
             lblMes = new Label();
             lblEstudiante = new Label();
             btnSalir = new Button();
@@ -71,15 +72,16 @@
             contextMenuStrip1 = new ContextMenuStrip(components);
             btnExportarReporte = new Button();
             btnMenuReportes = new Button();
+            dgvListado = new DataGridView();
             grpRegistro.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numCuotaMensual).BeginInit();
             grpControl.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numAño).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvListado).BeginInit();
             SuspendLayout();
             // 
             // grpRegistro
             // 
-            grpRegistro.Controls.Add(prgReportes);
             grpRegistro.Controls.Add(txtCelular);
             grpRegistro.Controls.Add(lblCelular);
             grpRegistro.Controls.Add(cmbParentesco);
@@ -100,19 +102,13 @@
             grpRegistro.Controls.Add(lblTelefono);
             grpRegistro.Controls.Add(lblDireccion);
             grpRegistro.Controls.Add(lblNombre);
+            grpRegistro.Font = new Font("Book Antiqua", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             grpRegistro.Location = new Point(180, 12);
             grpRegistro.Name = "grpRegistro";
             grpRegistro.Size = new Size(1053, 253);
             grpRegistro.TabIndex = 0;
             grpRegistro.TabStop = false;
             grpRegistro.Text = "Registro de estudiante y ruta";
-            // 
-            // prgReportes
-            // 
-            prgReportes.Location = new Point(660, 217);
-            prgReportes.Name = "prgReportes";
-            prgReportes.Size = new Size(178, 17);
-            prgReportes.TabIndex = 23;
             // 
             // txtCelular
             // 
@@ -171,6 +167,7 @@
             btnLimpiar.TabIndex = 14;
             btnLimpiar.Text = "Limpiar";
             btnLimpiar.UseVisualStyleBackColor = true;
+            btnLimpiar.Click += btnLimpiar_Click;
             // 
             // btnGuardar
             // 
@@ -195,6 +192,7 @@
             // numCuotaMensual
             // 
             numCuotaMensual.Location = new Point(120, 195);
+            numCuotaMensual.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             numCuotaMensual.Name = "numCuotaMensual";
             numCuotaMensual.Size = new Size(120, 22);
             numCuotaMensual.TabIndex = 11;
@@ -283,17 +281,25 @@
             lblNombre.TabIndex = 0;
             lblNombre.Text = "Nombre completo";
             // 
+            // prgReportes
+            // 
+            prgReportes.Location = new Point(22, 507);
+            prgReportes.Name = "prgReportes";
+            prgReportes.Size = new Size(120, 17);
+            prgReportes.TabIndex = 23;
+            // 
             // grpControl
             // 
+            grpControl.Controls.Add(btnBarrer);
             grpControl.Controls.Add(lstResultado);
             grpControl.Controls.Add(cmbMes);
             grpControl.Controls.Add(btnRegistrarPago);
-            grpControl.Controls.Add(numAño);
             grpControl.Controls.Add(cmbEstudiante);
             grpControl.Controls.Add(txtMonto);
             grpControl.Controls.Add(ckbPago);
             grpControl.Controls.Add(lblMonto);
             grpControl.Controls.Add(lblAño);
+            grpControl.Controls.Add(numAño);
             grpControl.Controls.Add(lblMes);
             grpControl.Controls.Add(lblEstudiante);
             grpControl.Location = new Point(180, 271);
@@ -303,10 +309,20 @@
             grpControl.TabStop = false;
             grpControl.Text = "Control de pagos y atrasos";
             // 
+            // btnBarrer
+            // 
+            btnBarrer.Location = new Point(362, 145);
+            btnBarrer.Name = "btnBarrer";
+            btnBarrer.Size = new Size(121, 35);
+            btnBarrer.TabIndex = 17;
+            btnBarrer.Text = "Limpiar";
+            btnBarrer.UseVisualStyleBackColor = true;
+            btnBarrer.Click += btnBarrer_Click;
+            // 
             // lstResultado
             // 
             lstResultado.FormattingEnabled = true;
-            lstResultado.Location = new Point(529, 21);
+            lstResultado.Location = new Point(559, 38);
             lstResultado.Name = "lstResultado";
             lstResultado.Size = new Size(488, 196);
             lstResultado.TabIndex = 16;
@@ -322,20 +338,13 @@
             // 
             // btnRegistrarPago
             // 
-            btnRegistrarPago.Location = new Point(343, 106);
+            btnRegistrarPago.Location = new Point(362, 85);
             btnRegistrarPago.Name = "btnRegistrarPago";
             btnRegistrarPago.Size = new Size(121, 33);
             btnRegistrarPago.TabIndex = 13;
             btnRegistrarPago.Text = "Registrar pago";
             btnRegistrarPago.UseVisualStyleBackColor = true;
             btnRegistrarPago.Click += btnRegistrarPago_Click;
-            // 
-            // numAño
-            // 
-            numAño.Location = new Point(92, 112);
-            numAño.Name = "numAño";
-            numAño.Size = new Size(81, 22);
-            numAño.TabIndex = 11;
             // 
             // cmbEstudiante
             // 
@@ -380,6 +389,16 @@
             lblAño.TabIndex = 2;
             lblAño.Text = "Año";
             // 
+            // numAño
+            // 
+            numAño.Location = new Point(92, 117);
+            numAño.Maximum = new decimal(new int[] { 2030, 0, 0, 0 });
+            numAño.Minimum = new decimal(new int[] { 2026, 0, 0, 0 });
+            numAño.Name = "numAño";
+            numAño.Size = new Size(81, 22);
+            numAño.TabIndex = 11;
+            numAño.Value = new decimal(new int[] { 2026, 0, 0, 0 });
+            // 
             // lblMes
             // 
             lblMes.AutoSize = true;
@@ -400,48 +419,53 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(22, 288);
+            btnSalir.Location = new Point(22, 390);
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(120, 35);
             btnSalir.TabIndex = 14;
             btnSalir.Text = "Salir";
             btnSalir.UseVisualStyleBackColor = true;
+            btnSalir.Click += btnSalir_Click;
             // 
             // btnPagosMensuales
             // 
-            btnPagosMensuales.Location = new Point(22, 229);
+            btnPagosMensuales.Location = new Point(22, 247);
             btnPagosMensuales.Name = "btnPagosMensuales";
             btnPagosMensuales.Size = new Size(120, 35);
             btnPagosMensuales.TabIndex = 15;
             btnPagosMensuales.Text = "Pagos mensuales";
             btnPagosMensuales.UseVisualStyleBackColor = true;
+            btnPagosMensuales.Click += btnPagosMensuales_Click;
             // 
             // btnRutas
             // 
-            btnRutas.Location = new Point(22, 168);
+            btnRutas.Location = new Point(22, 186);
             btnRutas.Name = "btnRutas";
             btnRutas.Size = new Size(120, 35);
             btnRutas.TabIndex = 16;
             btnRutas.Text = "Rutas";
             btnRutas.UseVisualStyleBackColor = true;
+            btnRutas.Click += btnRutas_Click;
             // 
             // btnEstudiante
             // 
-            btnEstudiante.Location = new Point(22, 102);
+            btnEstudiante.Location = new Point(22, 119);
             btnEstudiante.Name = "btnEstudiante";
             btnEstudiante.Size = new Size(120, 35);
             btnEstudiante.TabIndex = 17;
             btnEstudiante.Text = "Estudiante";
             btnEstudiante.UseVisualStyleBackColor = true;
+            btnEstudiante.Click += btnEstudiante_Click;
             // 
             // btnInicio
             // 
-            btnInicio.Location = new Point(22, 38);
+            btnInicio.Location = new Point(22, 56);
             btnInicio.Name = "btnInicio";
             btnInicio.Size = new Size(120, 35);
             btnInicio.TabIndex = 18;
             btnInicio.Text = "Inicio/apartado";
             btnInicio.UseVisualStyleBackColor = true;
+            btnInicio.Click += btnInicio_Click;
             // 
             // contextMenuStrip1
             // 
@@ -450,7 +474,7 @@
             // 
             // btnExportarReporte
             // 
-            btnExportarReporte.Location = new Point(22, 353);
+            btnExportarReporte.Location = new Point(22, 467);
             btnExportarReporte.Name = "btnExportarReporte";
             btnExportarReporte.RightToLeft = RightToLeft.Yes;
             btnExportarReporte.Size = new Size(120, 34);
@@ -461,18 +485,32 @@
             // 
             // btnMenuReportes
             // 
-            btnMenuReportes.Location = new Point(22, 415);
+            btnMenuReportes.Location = new Point(22, 322);
             btnMenuReportes.Name = "btnMenuReportes";
             btnMenuReportes.Size = new Size(120, 31);
             btnMenuReportes.TabIndex = 24;
             btnMenuReportes.Text = "Menú reportes";
             btnMenuReportes.UseVisualStyleBackColor = true;
+            btnMenuReportes.Click += btnMenuReportes_Click;
+            // 
+            // dgvListado
+            // 
+            dgvListado.AllowUserToAddRows = false;
+            dgvListado.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvListado.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvListado.Location = new Point(186, 12);
+            dgvListado.Name = "dgvListado";
+            dgvListado.ReadOnly = true;
+            dgvListado.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvListado.Size = new Size(1041, 500);
+            dgvListado.TabIndex = 27;
+            dgvListado.Visible = false;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 16F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.Azure;
+            BackColor = Color.Gainsboro;
             ClientSize = new Size(1245, 553);
             Controls.Add(btnMenuReportes);
             Controls.Add(btnExportarReporte);
@@ -481,6 +519,8 @@
             Controls.Add(btnRutas);
             Controls.Add(btnPagosMensuales);
             Controls.Add(btnSalir);
+            Controls.Add(prgReportes);
+            Controls.Add(dgvListado);
             Controls.Add(grpControl);
             Controls.Add(grpRegistro);
             Font = new Font("Book Antiqua", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
@@ -493,6 +533,7 @@
             grpControl.ResumeLayout(false);
             grpControl.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numAño).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvListado).EndInit();
             ResumeLayout(false);
         }
 
@@ -540,5 +581,7 @@
         private ProgressBar prgReportes;
         private Button btnExportarReporte;
         private Button btnMenuReportes;
+        private DataGridView dgvListado;
+        private Button btnBarrer;
     }
 }
